@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <!-- The first colour of the launch: the native screen and the animated splash share it. -->
+    <color name="splash_background">#071A21</color>
+    <color name="notification_accent">#2B899E</color>
+</resources>

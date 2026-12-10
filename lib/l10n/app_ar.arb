@@ -1,0 +1,1217 @@
+{
+  "@@locale": "ar",
+  "appName": "إشارة",
+  "appTagline": "أمان · تتبع · تشغيل",
+  "loading": "جارٍ التحميل…",
+  "restoringSession": "جارٍ استعادة جلستك…",
+  "retry": "إعادة المحاولة",
+  "cancel": "إلغاء",
+  "back": "رجوع",
+  "otherLanguage": "English",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "errorReference": "المرجع: {reference}",
+  "@errorReference": {
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "splashOfflineTitle": "لا يوجد اتصال بالإنترنت",
+  "splashOfflineBody": "تحقق من اتصال الشبكة وحاول مرة أخرى. إذا كانت لديك جلسة محفوظة، فسنفتح أحدث البيانات المحفوظة.",
+  "splashOpenSaved": "فتح آخر بيانات محفوظة",
+  "splashMaintenanceTitle": "النظام تحت الصيانة",
+  "splashMaintenanceBody": "حاول مرة أخرى بعد قليل. ستظل التنبيهات الحرجة تصل إلى مركز المراقبة.",
+  "splashErrorTitle": "تعذّر فتح التطبيق",
+  "splashConfigError": "إعدادات الاتصال بالخادم غير مكتملة في هذا الإصدار.",
+  "welcomeSkip": "تخطي",
+  "welcomeNext": "التالي",
+  "welcomeStart": "ابدأ",
+  "welcomeSlide1Title": "تابع أسطولك لحظة بلحظة",
+  "welcomeSlide1Body": "موقع كل مركبة وحالتها وسرعتها على الخريطة، مع تتبع الرحلات والمسارات.",
+  "welcomeSlide2Title": "تنبيه فوري وقت الخطر",
+  "welcomeSlide2Body": "سرقة، أو عبث بالجهاز، أو خروج من منطقة محددة، أو تجاوز للسرعة — يصلك تنبيه ويتخذ مركز المراقبة الإجراء اللازم.",
+  "welcomeSlide3Title": "مركز مراقبة 24/7",
+  "welcomeSlide3Body": "يتابع فريقنا الحوادث معك، ويمكنه إيقاف المركبة عن بُعد بعد الحصول على موافقتك.",
+  "loginTitle": "تسجيل الدخول",
+  "loginSubtitle": "تابع مركباتك وتنبيهاتك من أي مكان.",
+  "emailLabel": "البريد الإلكتروني",
+  "passwordLabel": "كلمة المرور",
+  "showPassword": "إظهار كلمة المرور",
+  "hidePassword": "إخفاء كلمة المرور",
+  "rememberMe": "تذكرني",
+  "forgotPasswordLink": "نسيت كلمة المرور؟",
+  "signInButton": "دخول",
+  "monitoringCenter": "مركز المراقبة 24/7",
+  "emailRequired": "أدخل بريدك الإلكتروني.",
+  "emailInvalid": "صيغة البريد غير صحيحة",
+  "passwordRequired": "أدخل كلمة المرور.",
+  "loginErrorInvalid": "البريد أو كلمة المرور غير صحيحة.",
+  "loginErrorDisabled": "هذا الحساب معطّل. يُرجى التواصل مع مدير الشركة.",
+  "loginErrorLocked": "تم قفل الحساب مؤقتاً بعد محاولات تسجيل دخول فاشلة. حاول مرة أخرى بعد قليل.",
+  "loginErrorOffline": "لا يوجد اتصال بالإنترنت. تأكد من الشبكة وحاول مرة أخرى.",
+  "loginErrorRoleNotAllowed": "تطبيق الهاتف مخصص لمدير الشركة ومدير الأسطول فقط. يُرجى استخدام منصة الويب.",
+  "loginErrorNoCompany": "لم يُربط حسابك بشركة بعد. يُرجى التواصل مع مدير الشركة.",
+  "loginErrorActivation": "يحتاج حسابك إلى التفعيل. يُرجى تفعيله أولاً من منصة الويب.",
+  "loginErrorRateLimited": "عدد المحاولات كبير. حاول مرة أخرى بعد قليل.",
+  "loginErrorMaintenance": "النظام قيد الصيانة. حاول مرة أخرى بعد قليل.",
+  "loginErrorGeneric": "حدث خطأ. حاول مرة أخرى.",
+  "forgotTitle": "نسيت كلمة المرور",
+  "forgotBody": "أدخل بريدك الإلكتروني وسنرسل إليك رمزاً مكوّناً من 6 أرقام لتعيين كلمة مرور جديدة. صلاحية الرمز 15 دقيقة.",
+  "forgotSend": "إرسال الرمز",
+  "forgotSending": "جارٍ الإرسال…",
+  "forgotSentTitle": "تحقق من بريدك الإلكتروني",
+  "forgotSentBody": "إذا كان البريد الإلكتروني مسجلاً لدينا، فسيصلك الرمز خلال دقائق. يُرجى التحقق أيضاً من مجلد الرسائل غير المرغوب فيها.",
+  "forgotResendIn": "إعادة الإرسال بعد {time}",
+  "@forgotResendIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "forgotResend": "إعادة الإرسال",
+  "forgotBackToLogin": "العودة إلى تسجيل الدخول",
+  "forgotRateLimited": "لقد طلبت عدداً كبيراً من الرموز. حاول مرة أخرى بعد قليل.",
+  "resetCodeLabel": "الرمز",
+  "resetCodeInvalid": "يجب أن يتكوّن الرمز من 6 أرقام.",
+  "newPasswordLabel": "كلمة المرور الجديدة",
+  "confirmPasswordLabel": "تأكيد كلمة المرور",
+  "passwordLength": "يجب أن يتراوح طول كلمة المرور بين 8 و64 حرفاً.",
+  "passwordMismatch": "كلمتا المرور غير متطابقتين.",
+  "resetSubmit": "تعيين كلمة المرور",
+  "resetDone": "تم تغيير كلمة المرور. ادخل بكلمة المرور الجديدة.",
+  "resetCodeWrong": "الرمز غير صحيح أو انتهت صلاحيته. اطلب رمزاً جديداً.",
+  "sessionEndedTitle": "تم تسجيل خروجك",
+  "sessionEndedBody": "انتهت الجلسة لحماية حسابك. سجّل الدخول مجدداً للمتابعة.",
+  "sessionRevokedTitle": "تم تسجيل خروجك من جهاز آخر",
+  "sessionRevokedBody": "أنهى أحدهم (أنت أو مدير النظام) هذه الجلسة. إذا لم تكن أنت، فغيّر كلمة المرور.",
+  "sessionDisabledTitle": "الحساب معطّل",
+  "sessionDisabledBody": "تواصل مع مدير شركتك لإعادة التفعيل.",
+  "sessionCompanyTitle": "اشتراك الشركة معلّق",
+  "sessionCompanyBody": "يُرجى التواصل مع مدير الشركة أو فريق الدعم لإعادة التفعيل.",
+  "sessionPasswordTitle": "تم تغيير كلمة المرور",
+  "sessionPasswordBody": "انتهت صلاحية الجلسات بعد تغيير كلمة المرور. سجّل الدخول باستخدام كلمة المرور الجديدة.",
+  "signInAgain": "تسجيل الدخول",
+  "logoutTitle": "تسجيل الخروج؟",
+  "logoutBody": "ستنتهي جلستك على هذا الجهاز، وكذلك على أي جهاز آخر سجّل الدخول باستخدام الحساب نفسه.",
+  "logoutConfirm": "تسجيل الخروج",
+  "navHome": "الرئيسية",
+  "navMap": "الخريطة",
+  "navVehicles": "المركبات",
+  "navAlerts": "التنبيهات",
+  "navMore": "المزيد",
+  "homeGreeting": "مرحباً، {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeGreetingNoName": "مرحباً",
+  "notificationsLabel": "الإشعارات، {count} جديدة",
+  "@notificationsLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "theftActive": "وضع السرقة نشط",
+  "incidentOpen": "حادث مفتوح",
+  "incidentStatusLine": "الحادث: {status}",
+  "@incidentStatusLine": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "incidentStatusNew": "جديد",
+  "incidentStatusAcknowledged": "قيد المعالجة",
+  "incidentStatusInProgress": "قيد المعالجة",
+  "incidentStatusActionPending": "قيد المعالجة",
+  "incidentStatusEscalated": "تم التصعيد",
+  "incidentStatusResolved": "تم الحل",
+  "incidentStatusClosed": "مغلق",
+  "incidentStatusFalsePositive": "إنذار كاذب",
+  "incidentStatusUnknown": "غير معروف",
+  "agoMinutes": "منذ {count} د",
+  "@agoMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoHours": "منذ {count} س",
+  "@agoHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoDays": "{count, plural, =1{منذ يوم} =2{منذ يومين} few{منذ {count} أيام} many{منذ {count} يوماً} other{منذ {count} يوم}}",
+  "@agoDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoNow": "الآن",
+  "yesterday": "أمس",
+  "statusAll": "الكل",
+  "statusMoving": "متحركة",
+  "statusStopped": "متوقفة",
+  "statusIdle": "في وضع الخمول",
+  "statusOffline": "غير متصلة",
+  "statusAlert": "إنذار",
+  "latestAlerts": "آخر التنبيهات المهمة",
+  "seeAll": "الكل",
+  "needsAttention": "يتطلب الانتباه",
+  "contactMonitoring": "تواصل مع مركز المراقبة",
+  "severityLow": "منخفضة",
+  "severityMedium": "متوسطة",
+  "severityHigh": "عالية",
+  "severityCritical": "حرجة",
+  "maintenanceOverdueKm": "متأخرة بمقدار {km} كم",
+  "@maintenanceOverdueKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "maintenanceOverdueDays": "{days, plural, =0{متأخرة منذ اليوم} =1{متأخرة منذ يوم} =2{متأخرة منذ يومين} few{متأخرة منذ {days} أيام} many{متأخرة منذ {days} يوماً} other{متأخرة منذ {days} يوم}}",
+  "@maintenanceOverdueDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "maintenanceDueKm": "تستحق بعد {km} كم",
+  "@maintenanceDueKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "maintenanceDueDays": "{days, plural, =0{تستحق اليوم} =1{تستحق بعد يوم} =2{تستحق بعد يومين} few{تستحق بعد {days} أيام} many{تستحق بعد {days} يوماً} other{تستحق بعد {days} يوم}}",
+  "@maintenanceDueDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeOverdue": "متأخرة",
+  "badgeDueSoon": "قريباً",
+  "documentExpires": "تنتهي صلاحيته في {date}",
+  "@documentExpires": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "daysCount": "{count, plural, =0{اليوم} =1{يوم واحد} =2{يومان} few{{count} أيام} many{{count} يوماً} other{{count} يوم}}",
+  "@daysCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "documentInsurance": "تأمين",
+  "documentRegistration": "وثيقة تسجيل",
+  "documentLicense": "رخصة",
+  "documentGeneric": "وثيقة",
+  "maintenancePreventive": "صيانة وقائية",
+  "maintenanceCorrective": "صيانة تصحيحية",
+  "maintenanceInspection": "فحص",
+  "maintenanceTires": "إطارات",
+  "maintenanceOilChange": "تبديل زيت المحرك",
+  "maintenanceBodywork": "هيكل وطلاء",
+  "maintenanceOther": "صيانة",
+  "allClearTitle": "كل شيء على ما يرام",
+  "allClearBody": "لا توجد تنبيهات مهمة أو عناصر تتطلب الانتباه حالياً.",
+  "offlineBanner": "لا يوجد اتصال — آخر تحديث {time}",
+  "@offlineBanner": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineBannerNoTime": "لا يوجد اتصال",
+  "staleBanner": "البيانات قديمة — آخر تحديث {time}",
+  "@staleBanner": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "homeLoadError": "تعذّر تحديث البيانات. نعرض أحدث البيانات المحفوظة.",
+  "homeLoadErrorNoCache": "تعذّر جلب البيانات.",
+  "callMonitoring": "الاتصال بمركز المراقبة",
+  "noMonitoringPhone": "رقم مركز المراقبة غير متوفر في هذا الإصدار.",
+  "moreTitle": "المزيد",
+  "moreIncidents": "الحوادث",
+  "moreIncidentsOpen": "{count, plural, =0{لا توجد حوادث مفتوحة} =1{حادث مفتوح واحد} =2{حادثان مفتوحان} few{{count} حوادث مفتوحة} many{{count} حادثاً مفتوحاً} other{{count} حادث مفتوح}}",
+  "@moreIncidentsOpen": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "moreMaintenance": "الصيانة والتذكيرات",
+  "moreMaintenanceOverdue": "{count, plural, =0{لا توجد صيانة متأخرة} =1{حالة صيانة متأخرة واحدة} =2{حالتا صيانة متأخرتان} few{{count} حالات صيانة متأخرة} many{{count} حالة صيانة متأخرة} other{{count} حالة صيانة متأخرة}}",
+  "@moreMaintenanceOverdue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "moreNotifications": "الإشعارات",
+  "moreProfile": "الملف الشخصي",
+  "moreSettings": "الإعدادات",
+  "moreSettingsSubtitle": "اللغة، المظهر، الإشعارات، الأمان",
+  "moreContact": "التواصل مع المراقبة",
+  "moreAbout": "حول التطبيق والدعم",
+  "moreLogout": "تسجيل الخروج",
+  "moreLanguage": "اللغة",
+  "comingSoonTitle": "قريباً",
+  "comingSoonBody": "سيُتاح هذا القسم في المرحلة القادمة.",
+  "verifyTitle": "رمز التحقق",
+  "verifyBody": "أرسلنا رمزاً مكوّناً من 6 أرقام إلى البريد الإلكتروني المسجل في الحساب {email}.",
+  "@verifyBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyCodeLabel": "رمز التحقق من 6 أرقام",
+  "verifySubmit": "تحقق",
+  "verifyVerifying": "جارٍ التحقق…",
+  "verifyExpiresIn": "تنتهي صلاحية الرمز بعد {time}",
+  "@verifyExpiresIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyExpired": "انتهت صلاحية الرمز. اطلب رمزاً جديداً.",
+  "verifyResend": "إرسال رمز جديد",
+  "verifyBack": "العودة إلى بيانات تسجيل الدخول",
+  "codeErrorFormat": "اكتب الرمز المكوّن من 6 أرقام.",
+  "codeErrorInvalid": "الرمز غير صحيح أو منتهي الصلاحية أو سبق استخدامه. حاول مرة أخرى أو اطلب رمزاً جديداً.",
+  "codeErrorRateLimited": "لقد طلبت عدداً كبيراً من الرموز خلال ساعة واحدة. حاول مرة أخرى بعد قليل.",
+  "loginErrorNoEmail": "لا يوجد بريد إلكتروني مرتبط بهذا الحساب لإرسال رمز التحقق. يُرجى التواصل مع مدير النظام.",
+  "agoSeconds": "قبل {count} ث",
+  "@agoSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoMinutesShort": "قبل {count} د",
+  "@agoMinutesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoHoursShort": "قبل {count} س",
+  "@agoHoursShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoDaysShort": "{count, plural, =1{قبل يوم} =2{قبل يومين} few{قبل {count} أيام} many{قبل {count} يوماً} other{قبل {count} يوم}}",
+  "@agoDaysShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lastSeenAgo": "آخر ظهور {ago}",
+  "@lastSeenAgo": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "statusStolen": "مسروقة",
+  "unassignedDriver": "غير مُعيّن",
+  "speedValue": "{speed} كم/س",
+  "@speedValue": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "noValue": "—",
+  "vehiclesTitle": "المركبات",
+  "vehiclesCount": "{count, plural, =0{لا توجد مركبات} =1{مركبة واحدة} =2{مركبتان} few{{count} مركبات} many{{count} مركبة} other{{count} مركبة}}",
+  "@vehiclesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vehiclesSearchHint": "ابحث باللوحة أو الاسم",
+  "vehiclesEmptyTitle": "لا توجد مركبات حتى الآن",
+  "vehiclesEmptyBody": "تتم الإضافة والتعديل من لوحة الويب.",
+  "vehiclesNoResults": "لا توجد مركبات",
+  "clearSearch": "مسح البحث",
+  "vehiclesTruncated": "{count, plural, few{نعرض أول {count} مركبات.} many{نعرض أول {count} مركبة.} other{نعرض أول {count} مركبة.}}",
+  "@vehiclesTruncated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vehiclesLoadError": "تعذّر جلب المركبات.",
+  "mapSearchHint": "ابحث باستخدام رقم اللوحة أو الاسم",
+  "mapFilterEmpty": "لا توجد مركبات بهذه الحالة",
+  "mapNoPositions": "لا تتوفر مواقع للمركبات حتى الآن.",
+  "mapReconnecting": "جارٍ إعادة الاتصال…",
+  "speedLabel": "السرعة",
+  "ignitionLabel": "الإشعال",
+  "ignitionOn": "قيد التشغيل",
+  "ignitionOff": "مطفأ",
+  "lastUpdateLabel": "آخر تحديث",
+  "detailsButton": "التفاصيل",
+  "followButton": "تتبّع",
+  "closeCard": "إغلاق",
+  "lastSeenLabel": "آخر ظهور",
+  "gpsLabel": "GPS",
+  "gpsStrong": "قوية",
+  "gpsWeak": "ضعيفة",
+  "gpsNone": "غير متوفرة",
+  "gpsSatellites": "{quality} · {count, plural, =0{لا توجد أقمار} =1{قمر واحد} =2{قمران} few{{count} أقمار} many{{count} قمراً} other{{count} قمر}}",
+  "@gpsSatellites": {
+    "placeholders": {
+      "quality": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "odometerLabel": "العداد",
+  "odometerValue": "{km} كم",
+  "@odometerValue": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "driverLabel": "السائق",
+  "callDriver": "اتصال بالسائق",
+  "deviceLabel": "الجهاز",
+  "deviceOnline": "متصل",
+  "deviceOffline": "غير متصل",
+  "noDevice": "لا يوجد جهاز مرتبط",
+  "noOpenIncident": "لا يوجد حادث مفتوح لهذه المركبة",
+  "linkTrips": "الرحلات",
+  "linkAlerts": "التنبيهات",
+  "linkGeofences": "المناطق",
+  "linkMonitoring": "المراقبة",
+  "vehicleOfflineNotice": "المركبة غير متصلة — آخر ظهور {ago}",
+  "@vehicleOfflineNotice": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsLoadError": "تعذّر جلب بيانات المركبة.",
+  "mapShowAll": "عرض كل المركبات",
+  "alertsTitle": "التنبيهات",
+  "markAllRead": "تعليم الكل كمقروء",
+  "tabAll": "الكل",
+  "tabCritical": "حرجة",
+  "tabUnread": "غير مقروءة",
+  "today": "اليوم",
+  "alertsEmpty": "لا توجد تنبيهات",
+  "alertsAllRead": "تمت قراءة جميع التنبيهات",
+  "alertsLoadError": "تعذّر جلب التنبيهات.",
+  "alertStatusNew": "جديد",
+  "alertStatusAcknowledged": "تم الاطلاع",
+  "alertStatusIncident": "مرتبط بحادث",
+  "alertStatusResolved": "تم الحل",
+  "alertStatusCleared": "زال · بحاجة إلى مراجعة",
+  "unreadLabel": "غير مقروء",
+  "alertNotAvailable": "التنبيه غير متاح",
+  "alertNotAvailableBody": "قد يكون التنبيه تابعاً لشركة أخرى أو قد حُذف.",
+  "locationUnavailable": "الموقع غير متوفر",
+  "factVehicle": "المركبة",
+  "factDriver": "السائق",
+  "factSpeedAtTime": "السرعة حينها",
+  "factRepeat": "التكرار",
+  "factStatus": "الحالة",
+  "repeatValue": "×{count}",
+  "@repeatValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "incidentNumber": "الحادث {number}",
+  "@incidentNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "openVehicle": "فتح المركبة",
+  "callMonitoringButton": "اتصل بالمراقبة",
+  "alertsShowingCache": "يتم عرض أحدث البيانات · {time}",
+  "@alertsShowingCache": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "tripsTitle": "الرحلات",
+  "periodToday": "اليوم",
+  "periodYesterday": "أمس",
+  "periodWeek": "7 أيام",
+  "periodCustom": "مخصص",
+  "summaryTrips": "الرحلات",
+  "summaryDistance": "المسافة",
+  "summaryDriving": "وقت القيادة",
+  "tripsEmpty": "لا توجد رحلات خلال هذه الفترة",
+  "changePeriod": "تغيير الفترة",
+  "tripsLoadError": "تعذّر جلب الرحلات.",
+  "tripStart": "انطلاق",
+  "tripEnd": "وصول",
+  "distanceValue": "{km} كم",
+  "@distanceValue": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "minutesValue": "{minutes} د",
+  "@minutesValue": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "routeDistance": "المسافة",
+  "routeDuration": "المدة",
+  "routeMaxSpeed": "أقصى سرعة",
+  "routeStops": "التوقفات",
+  "routeNeedsConnection": "يتطلب عرض المسار اتصالاً بالإنترنت",
+  "routeLoadError": "تعذّر جلب المسار.",
+  "routeNoPoints": "لا توجد نقاط مسجلة لهذه الرحلة.",
+  "routeSimplified": "المسار طويل، وقد عُرض بصورة مبسطة.",
+  "playLabel": "تشغيل",
+  "pauseLabel": "إيقاف",
+  "playbackSpeed": "سرعة التشغيل ×{speed}",
+  "@playbackSpeed": {
+    "placeholders": {
+      "speed": {
+        "type": "int"
+      }
+    }
+  },
+  "routeTitle": "رحلة {number}",
+  "@routeTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "drivingEventSpeeding": "تجاوز السرعة",
+  "drivingEventBraking": "فرملة قوية",
+  "drivingEventAcceleration": "تسارع قوي",
+  "drivingEventCornering": "انعطاف حاد",
+  "incidentsTitle": "الحوادث",
+  "incidentsTabAll": "الكل",
+  "incidentsTabOpen": "مفتوحة",
+  "incidentsTabClosed": "مغلقة",
+  "incidentsSectionOpen": "مفتوحة",
+  "incidentsSectionRecent": "الأخيرة",
+  "incidentsEmpty": "لا توجد حوادث",
+  "incidentsEmptyBody": "سيظهر هنا أي حادث يُفتح على إحدى مركباتك.",
+  "incidentsLoadError": "تعذّر التحميل",
+  "incidentTypeTheft": "سرقة",
+  "incidentResponsible": "المسؤول",
+  "awaitingClaim": "بانتظار الاستلام",
+  "monitoringCentre": "مركز المراقبة",
+  "progressTitle": "مراحل المعالجة",
+  "eventsTitle": "أهم الأحداث",
+  "incidentClosedNotice": "الحادث مغلق. يُرجى التواصل مع مركز المراقبة عند الحاجة إلى المساعدة.",
+  "messagesUnavailable": "المراسلة مع مركز المراقبة غير متاحة عبر التطبيق حالياً. يُرجى الاتصال بالمركز.",
+  "incidentNotAvailable": "الحادث غير متاح",
+  "eventCreated": "تم فتح الحادث",
+  "eventClaimed": "استلمه مركز المراقبة",
+  "eventVerified": "تم التحقق",
+  "eventWorkStarted": "بدأت المعالجة",
+  "eventEscalated": "تصعيد",
+  "eventActionRequested": "طُلب إجراء",
+  "eventActionApproved": "تمت الموافقة على الإجراء",
+  "eventActionRejected": "تم رفض الإجراء",
+  "eventActionExecuted": "تم تنفيذ الإجراء",
+  "eventResolved": "تم حل الحادث",
+  "eventClosed": "تم إغلاق الحادث",
+  "eventFalsePositive": "إنذار كاذب",
+  "eventReopened": "أُعيد فتح الحادث",
+  "eventStatusChanged": "تغيّرت الحالة",
+  "sensitiveActions": "إجراءات حساسة (حسب صلاحيتك)",
+  "sensitiveNote": "تتطلب الإجراءات الحساسة إعادة إدخال كلمة المرور ومتابعة مركز المراقبة.",
+  "theftReportButton": "الإبلاغ عن سرقة (وضع السرقة)",
+  "theftActiveButton": "وضع السرقة نشط",
+  "theftSinceMinutes": "{count, plural, =0{مبلّغ عن سرقتها الآن} =1{مبلّغ عن سرقتها منذ دقيقة} =2{مبلّغ عن سرقتها منذ دقيقتين} few{مبلّغ عن سرقتها منذ {count} دقائق} many{مبلّغ عن سرقتها منذ {count} دقيقة} other{مبلّغ عن سرقتها منذ {count} دقيقة}}",
+  "@theftSinceMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "theftSinceHours": "{count, plural, =1{مبلّغ عن سرقتها منذ ساعة} =2{مبلّغ عن سرقتها منذ ساعتين} few{مبلّغ عن سرقتها منذ {count} ساعات} many{مبلّغ عن سرقتها منذ {count} ساعة} other{مبلّغ عن سرقتها منذ {count} ساعة}}",
+  "@theftSinceHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "theftSinceUnknown": "مبلّغ عن سرقتها",
+  "liveBadge": "مباشر",
+  "monitoringFollowing": "مركز المراقبة يتابع الحالة",
+  "placeLabel": "المكان",
+  "placeUnknown": "غير معروف",
+  "openIncidentButton": "فتح الحادث",
+  "cancelTheft": "إلغاء وضع السرقة",
+  "theftEnded": "انتهى وضع السرقة.",
+  "theftStep": "الخطوة {step} من 3 · {plate}",
+  "@theftStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "plate": {
+        "type": "String"
+      }
+    }
+  },
+  "theftIntro": "يتابع مركز المراقبة المركبة لحظياً، ويُحدَّث موقعها بوتيرة أسرع.",
+  "theftReasonTitle": "ما الذي حدث؟",
+  "reasonNotInPlace": "المركبة ليست في موقعها",
+  "reasonDriverReported": "السائق بلّغ",
+  "reasonSuspicious": "حركة مشبوهة",
+  "reasonOther": "سبب آخر",
+  "theftDetails": "تفاصيل",
+  "theftDetailsRequired": "أدخل 10 أحرف على الأقل.",
+  "theftIncidentTitle": "ربط الحادث",
+  "theftNewIncident": "فتح حادث سرقة جديد",
+  "theftLinkIncident": "ربط بحادث مفتوح",
+  "confirmIdentity": "أكّد هويتك",
+  "theftActivate": "تفعيل وضع السرقة",
+  "nextButton": "التالي",
+  "pleaseWait": "يرجى الانتظار…",
+  "wrongPassword": "كلمة المرور غير صحيحة.",
+  "wrongPasswordLeft": "{count, plural, =1{كلمة المرور غير صحيحة. تبقّت لك محاولة واحدة.} =2{كلمة المرور غير صحيحة. تبقّت لك محاولتان.} few{كلمة المرور غير صحيحة. تبقّت لك {count} محاولات.} many{كلمة المرور غير صحيحة. تبقّت لك {count} محاولة.} other{كلمة المرور غير صحيحة. تبقّت لك {count} محاولة.}}",
+  "@wrongPasswordLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reauthLocked": "تجاوزت عدد المحاولات المسموح به. يُرجى الاتصال بمركز المراقبة أو المحاولة مجدداً بعد قليل.",
+  "reauthFailed": "تعذّر التحقق. حاول مرة أخرى.",
+  "theftOffline": "يتطلب التفعيل اتصالاً بالإنترنت. يُرجى الاتصال بمركز المراقبة مباشرة.",
+  "theftNotAllowed": "ليست لديك صلاحية تنفيذ هذه العملية.",
+  "theftActivated": "وضع السرقة مفعّل. بدأ مركز المراقبة بمتابعة المركبة.",
+  "theftUncertain": "لم نتلقَّ تأكيداً نهائياً. نتحقق من حالة المركبة قبل إجراء أي محاولة جديدة.",
+  "theftCancelTitle": "إلغاء وضع السرقة",
+  "endRecovered": "تم استرداد المركبة",
+  "endFalseReport": "بلاغ غير صحيح",
+  "endOther": "سبب آخر",
+  "theftCancelled": "تم إلغاء وضع السرقة. لا يزال الحادث قيد متابعة مركز المراقبة.",
+  "cancelNeedsConnection": "يلزم الاتصال بالإنترنت لإلغاء الوضع",
+  "commandsTitle": "أوامر المركبة",
+  "requestCommand": "طلب أمر",
+  "currentRequest": "الطلب الحالي",
+  "previousRequests": "الطلبات السابقة",
+  "commandsEmpty": "لا توجد أوامر",
+  "commandsFooter": "تتطلب الأوامر الحساسة موافقة مركز المراقبة، ولا تُنفّذ إلا بعد توقف المركبة.",
+  "cmdPendingApproval": "بانتظار الموافقة",
+  "cmdApproved": "تمت الموافقة",
+  "cmdQueued": "في قائمة الانتظار",
+  "cmdSent": "تم الإرسال",
+  "cmdAcknowledged": "تم الاستلام",
+  "cmdCompleted": "تم التنفيذ",
+  "cmdRejected": "مرفوض",
+  "cmdFailed": "فشل التنفيذ",
+  "cmdTimeout": "انتهت المهلة الزمنية",
+  "cmdCancelled": "أُلغي",
+  "cmdUnknown": "غير معروف",
+  "waitingStop": "بانتظار توقف المركبة ({speed} كم/س)",
+  "@waitingStop": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "commandStep": "الخطوة {step} من {total} · {plate}",
+  "@commandStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "plate": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseCommand": "اختر الأمر",
+  "tagImmediate": "فوري",
+  "tagNoApproval": "دون موافقة",
+  "tagSensitive": "حساس",
+  "tagApproval": "بموافقة مركز المراقبة",
+  "tagWhenStopped": "عند التوقف",
+  "openRequestExists": "يوجد طلب قيد المتابعة",
+  "reasonAndWarnings": "السبب والتحذيرات",
+  "movingWarning": "المركبة تتحرك. لن يُنفّذ الأمر إلا بعد توقفها.",
+  "approvalWarning": "يتطلب هذا الأمر موافقة مركز المراقبة.",
+  "speedNow": "السرعة الآن",
+  "executionLabel": "التنفيذ",
+  "whenSpeedBelow": "عندما تقل السرعة عن 5 كم/س",
+  "immediately": "فوراً",
+  "reasonLabel": "السبب",
+  "reasonHint": "ما سبب طلب هذا الأمر؟",
+  "reasonLength": "يجب أن يتراوح طول السبب بين 10 و500 حرف",
+  "sendRequest": "إرسال الطلب",
+  "commandSent": "تم إرسال الطلب. يمكنك متابعة حالته من شاشة أوامر المركبة.",
+  "commandNeedsConnection": "يلزم الاتصال بالإنترنت لإرسال الأمر",
+  "commandNotSupported": "جهاز المركبة لا يدعم هذا الأمر.",
+  "commandNotAllowed": "لا تسمح سياسة الشركة أو صلاحياتك بتنفيذ هذا الأمر.",
+  "commandRecentSignIn": "يتطلب هذا الأمر تسجيل دخول حديثاً. سجّل الخروج ثم سجّل الدخول مجدداً.",
+  "commandUncertain": "لم نتلقَّ تأكيداً نهائياً. ربما أُرسل الطلب بالفعل. تحقق من القائمة قبل إرساله مرة أخرى.",
+  "resendSame": "أعد إرسال الطلب نفسه",
+  "discardRequest": "تجاهل",
+  "noCommandsAvailable": "لا توجد أوامر متاحة لهذه المركبة.",
+  "commandRequestedAt": "تم تقديم الطلب",
+  "commandQueuedAt": "أُضيف إلى قائمة الانتظار",
+  "commandSentAt": "تم الإرسال إلى الجهاز",
+  "commandAckAt": "استلمه الجهاز",
+  "commandFinishedAt": "اكتمل التنفيذ",
+  "commandResult": "النتيجة",
+  "linkCommands": "الأوامر",
+  "commandFor": "لـ {plate}",
+  "@commandFor": {
+    "placeholders": {
+      "plate": {
+        "type": "String"
+      }
+    }
+  },
+  "loadMore": "عرض المزيد",
+  "commandDetails": "تفاصيل الطلب",
+  "commandReasonShown": "السبب: {reason}",
+  "@commandReasonShown": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "commandsNoAccess": "ليست لديك صلاحية عرض أوامر هذه المركبة.",
+  "stageOverdue": "متأخرة",
+  "stageDue": "مستحقة",
+  "stageUpcoming": "قادمة",
+  "wasDueAtKm": "كانت مستحقة عند {km} كم",
+  "@wasDueAtKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "wasDueOn": "كان موعد الاستحقاق في {date}",
+  "@wasDueOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dueAtKm": "مستحقة عند {km} كم",
+  "@dueAtKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "dueOn": "موعد الاستحقاق: {date}",
+  "@dueOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyOverdue": "لا توجد أعمال صيانة متأخرة",
+  "emptyDue": "لا توجد أعمال صيانة مستحقة",
+  "emptyUpcoming": "لا توجد أعمال صيانة قادمة",
+  "expiringDocuments": "وثائق قاربت صلاحيتها على الانتهاء",
+  "driverLicence": "رخصة سائق",
+  "maintenancePartial": "تعذّرت قراءة بيانات الصيانة لبعض المركبات. اسحب الشاشة للتحديث.",
+  "maintenanceLoadError": "تعذّر تحميل بيانات الصيانة.",
+  "zonesHeader": "{name} · المناطق",
+  "@zonesHeader": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "linkedZones": "المناطق المرتبطة",
+  "zonesCount": "{count, plural, =0{لا توجد مناطق} =1{منطقة واحدة} =2{منطقتان} few{{count} مناطق} other{{count} منطقة}}",
+  "@zonesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "zonesEmpty": "لا توجد مناطق مرتبطة بهذه المركبة",
+  "zonesEmptyBody": "يمكن لمدير الشركة إنشاء المناطق وربطها من لوحة الويب.",
+  "zonesError": "تعذّر تحميل المناطق.",
+  "zoneInside": "داخل المنطقة",
+  "zoneOutside": "خارج المنطقة",
+  "zoneUnknown": "غير معروف",
+  "zoneCircle": "دائرة {size}",
+  "@zoneCircle": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "zonePolygon": "مضلّع",
+  "metres": "{value} م",
+  "@metres": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "kilometres": "{value} كم",
+  "@kilometres": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "triggerEntry": "تنبيه عند الدخول",
+  "triggerExit": "تنبيه عند الخروج",
+  "triggerBoth": "دخول وخروج",
+  "triggerStay": "مكوث",
+  "zoneNoRules": "بدون قواعد",
+  "zoneScheduled": "وفق جدول زمني",
+  "zoneCritical": "حرجة",
+  "recentCrossings": "أحدث حالات الدخول والخروج",
+  "enteredZone": "دخل {name}",
+  "@enteredZone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exitedZone": "خرج من {name}",
+  "@exitedZone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "stayedZone": "مكث في {name}",
+  "@stayedZone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noCrossings": "لم تُسجّل أي حالات دخول أو خروج خلال الأيام السبعة الماضية",
+  "unknownZoneName": "منطقة",
+  "editButton": "تعديل",
+  "saveButton": "حفظ",
+  "fullNameLabel": "الاسم",
+  "phoneLabel": "الهاتف",
+  "companyLabel": "الشركة",
+  "roleLabel": "الدور",
+  "nameLength": "يجب أن يتراوح طول الاسم بين حرفين و60 حرفاً",
+  "phoneInvalid": "رقم الهاتف غير صحيح. مثال: 0933 507 112",
+  "profileAdminNote": "لا يمكن تغيير البريد الإلكتروني والشركة والدور إلا من قِبل مدير النظام.",
+  "profileSaved": "تم حفظ الملف الشخصي",
+  "profileLoadError": "تعذّر تحميل الملف الشخصي.",
+  "profileOffline": "يتطلب التعديل الاتصال بالإنترنت.",
+  "profileNotEditable": "لا يمكنك تعديل الملف الشخصي حالياً. يُرجى تفعيل حسابك أولاً.",
+  "roleCompanyAdmin": "مدير شركة",
+  "roleFleetManager": "مدير أسطول",
+  "appearanceLabel": "المظهر",
+  "themeLight": "فاتح",
+  "themeDark": "داكن",
+  "themeSystem": "حسب النظام",
+  "languageDeviceNote": "يتغير اتجاه الواجهة فوراً، وتُحفظ اللغة على هذا الجهاز.",
+  "notifySettingsSubtitle": "السرقة، الحوادث، الأوامر، التنبيهات",
+  "notifyTheft": "السرقة",
+  "notifyTheftHint": "عند تفعيل وضع السرقة على إحدى المركبات",
+  "notifyIncidents": "الحوادث",
+  "notifyIncidentsHint": "حادث جديد، أو تعيين، أو تصعيد، أو إعادة فتح",
+  "notifyCommands": "الأوامر",
+  "notifyCommandsHint": "عند تغير حالة أمر أرسلته إلى إحدى المركبات",
+  "notifyAlerts": "التنبيهات",
+  "notifyAlertsHint": "التنبيهات التي يتم رصدها على مركباتك",
+  "notifyMinSeverity": "أقل درجة خطورة",
+  "notifySeverityLow": "منخفضة",
+  "notifySeverityMedium": "متوسطة",
+  "notifySeverityHigh": "عالية",
+  "notifySeverityCritical": "حرجة",
+  "notifyBlockedByPhone": "الإشعارات معطّلة لتطبيق إشارة من إعدادات الهاتف.",
+  "notifySaveFailed": "تعذّر حفظ التعديل. حاول مرة أخرى.",
+  "notifyTestButton": "إرسال إشعار تجريبي",
+  "notifyTestSent": "تم الإرسال. من المفترض أن يصل الإشعار إلى هاتفك خلال لحظات.",
+  "notifyTestDryRun": "الخادم في وضع الاختبار؛ لذلك لن يصل إشعار إلى هاتفك.",
+  "notifyTestNoDevice": "هذا الهاتف غير مسجل بعد. حاول مرة أخرى بعد قليل.",
+  "notifyTestFailed": "تعذّر إرسال الإشعار التجريبي. حاول مرة أخرى.",
+  "securityTitle": "الأمان",
+  "securitySubtitle": "كلمة المرور، تطبيق المصادقة، الجلسات",
+  "changePasswordTitle": "تغيير كلمة المرور",
+  "currentPasswordLabel": "كلمة المرور الحالية",
+  "ruleLength": "12 حرفاً على الأقل",
+  "ruleCase": "حرف كبير وحرف صغير",
+  "ruleDigit": "رقم واحد على الأقل",
+  "ruleSymbol": "رمز واحد على الأقل",
+  "currentPasswordRequired": "اكتب كلمة المرور الحالية",
+  "currentPasswordInvalid": "كلمة المرور الحالية غير صحيحة",
+  "passwordRateLimited": "عدد المحاولات كبير. حاول مرة أخرى بعد قليل.",
+  "passwordWeak": "كلمة المرور لا تستوفي الشروط المطلوبة",
+  "passwordSame": "يجب أن تختلف كلمة المرور الجديدة عن كلمة المرور الحالية.",
+  "passwordHistory": "سبق أن استخدمت كلمة المرور هذه. اختر كلمة مرور جديدة.",
+  "passwordChanged": "تم تغيير كلمة المرور وإنهاء الجلسات على الأجهزة الأخرى.",
+  "passwordOffline": "يتطلب تغيير كلمة المرور اتصالاً بالإنترنت.",
+  "changePasswordButton": "غيّر كلمة المرور",
+  "appVersionLabel": "نسخة التطبيق",
+  "lastDataUpdate": "آخر تحديث للبيانات",
+  "notYet": "لم يحدث بعد",
+  "monitoringAllDay": "مركز المراقبة 24/7",
+  "supportLabel": "الدعم الفني",
+  "licencesLabel": "التراخيص مفتوحة المصدر",
+  "sessionsTitle": "الجلسات النشطة",
+  "thisDevice": "هذا الجهاز",
+  "otherSession": "جلسة على جهاز آخر",
+  "sessionStarted": "بدأت في {time}",
+  "@sessionStarted": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sessionLastActive": "آخر نشاط: {time}",
+  "@sessionLastActive": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sessionCurrent": "الحالي",
+  "sessionConnected": "متصل الآن",
+  "endSession": "إنهاء",
+  "endSessionTitle": "هل تريد إنهاء هذه الجلسة؟",
+  "endSessionBody": "سيتم تسجيل الخروج من الحساب على الجهاز الآخر فوراً.",
+  "sessionsError": "تعذّر تحميل الجلسات.",
+  "sessionEndFailed": "تعذّر إنهاء الجلسة. حاول مرة أخرى.",
+  "sessionEndNotAllowed": "ليست لديك صلاحية إنهاء هذه الجلسة.",
+  "sessionsOneAtATime": "يسمح الحساب بجلسة واحدة فقط في كل مرة؛ يؤدي تسجيل الدخول من جهاز آخر إلى تسجيل الخروج من الجهاز الأول.",
+  "signOutEverywhere": "الخروج من كل الأجهزة",
+  "signOutEverywhereTitle": "الخروج من كل الأجهزة؟",
+  "signOutEverywhereBody": "سيتم إنهاء جميع جلسات حسابك، بما فيها جلسة هذا الجهاز، وستعود إلى شاشة تسجيل الدخول.",
+  "signOutEverywhereConfirm": "تسجيل الخروج من جميع الأجهزة",
+  "signOutEverywhereFailed": "لم نتلقَّ تأكيداً من الخادم، لذلك لم تُنهَ الجلسات. حاول مرة أخرى.",
+  "actionNeedsConnection": "تتطلب هذه العملية اتصالاً بالإنترنت.",
+  "homeVehiclesUnit": "مركبة",
+  "homeMovingNow": "{count, plural, =1{مركبة واحدة تتحرك الآن} =2{مركبتان تتحركان الآن} few{{count} مركبات تتحرك الآن} many{{count} مركبة تتحرك الآن} other{{count} مركبة تتحرك الآن}}",
+  "@homeMovingNow": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNoneMoving": "لا توجد مركبات تتحرك حالياً",
+  "pulseAlerts": "تنبيهات مفتوحة",
+  "pulseIncidents": "حوادث مفتوحة",
+  "pulseMaintenance": "صيانة متأخرة",
+  "homeLiveMap": "الخريطة المباشرة",
+  "openMap": "عرض الخريطة",
+  "onTheRoad": "على الطريق الآن",
+  "mapUpdated": "آخر تحديث {time}",
+  "@mapUpdated": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMonitoringBody": "فريق المراقبة مستعد للتعامل مع أي حالة طارئة",
+  "callShort": "اتصل",
+  "homeNoPositions": "لا تتوفر مواقع حتى الآن",
+  "speedUnit": "كم/س",
+  "themeDeviceNote": "يُطبّق فوراً ويُحفظ على هذا الجهاز. يتبع خيار «حسب النظام» إعدادات الهاتف.",
+  "vehicleAlertsTitle": "تنبيهات المركبة",
+  "vehicleAlertsEmpty": "لا توجد تنبيهات لهذه المركبة خلال الأيام الثلاثين الماضية",
+  "filtersTitle": "الفلاتر",
+  "filtersStatus": "الحالة",
+  "filtersGroup": "المجموعة",
+  "filtersBranch": "الفرع",
+  "filtersShow": "{count, plural, =0{عرض 0 مركبة} =1{عرض مركبة واحدة} =2{عرض مركبتين} few{عرض {count} مركبات} many{عرض {count} مركبة} other{عرض {count} مركبة}}",
+  "@filtersShow": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filtersClear": "مسح الكل",
+  "filtersClearAction": "مسح الفلاتر",
+  "mapMyLocation": "موقعي",
+  "mapYouAreHere": "موقعك",
+  "locationDenied": "تعذّر تحديد موقعك لأن إذن الوصول إلى الموقع مرفوض. يُرجى تفعيله من إعدادات الهاتف.",
+  "locationServiceOff": "خدمة الموقع معطّلة على الهاتف. فعّلها وحاول مرة أخرى.",
+  "locationOpenSettings": "فتح الإعدادات",
+  "locationFixFailed": "تعذّر تحديد موقعك حالياً. حاول مرة أخرى.",
+  "offlineMapsTitle": "الخرائط بدون إنترنت",
+  "offlineMapsIntro": "قم بتنزيل خريطة البلد مرة واحدة، وبعد ذلك ستعمل الخريطة دون اتصال بالإنترنت.",
+  "offlineMapsNone": "لا توجد خريطة مُنزّلة",
+  "offlineMapsWifiOnly": "التنزيل عبر Wi-Fi فقط",
+  "offlineMapsWifiOnlyNote": "قد يصل حجم الخرائط إلى مئات الميغابايت. كما تُنزّل التحديثات تلقائياً عبر Wi-Fi.",
+  "offlineMapsInstalled": "منزّلة · {version}",
+  "offlineMapsDataDate": "بيانات الخريطة من {date}",
+  "offlineMapsUpdateAvailable": "يتوفر إصدار جديد",
+  "offlineMapsDownload": "تنزيل",
+  "offlineMapsUpdate": "تحديث",
+  "offlineMapsResume": "متابعة",
+  "offlineMapsStop": "إيقاف",
+  "offlineMapsDelete": "حذف",
+  "offlineMapsDeleteTitle": "حذف خريطة {name}؟",
+  "offlineMapsDeleteBody": "ستختفي الشوارع من الخريطة حتى تعيد تنزيلها.",
+  "offlineMapsSizeMb": "{value} ميغابايت",
+  "offlineMapsSizeGb": "{value} غيغابايت",
+  "offlineMapsProgress": "{received} من {total}",
+  "offlineMapsPaused": "متوقف عند {received} من {total}",
+  "offlineMapsStageStyle": "جارٍ تجهيز نمط الخريطة…",
+  "offlineMapsStageTiles": "جارٍ تنزيل الخريطة…",
+  "offlineMapsStageVerifying": "جارٍ التحقق من الملف…",
+  "offlineMapsStageInstalling": "جارٍ تثبيت الخريطة…",
+  "offlineMapsConfirmTitle": "تنزيل خريطة {name}",
+  "offlineMapsConfirmBody": "حجم الملف {size}. تأكد من توفر مساحة فارغة على الهاتف تعادل ضعفي حجم الملف أثناء التحديث.",
+  "offlineMapsNeedsWifi": "أنت غير متصل بشبكة Wi-Fi. هل تريد تنزيلها باستخدام بيانات الهاتف؟",
+  "offlineMapsUseData": "التنزيل عبر بيانات الهاتف",
+  "offlineMapsOffline": "لا يوجد اتصال بالإنترنت. الخرائط المُنزّلة متاحة، لكن التنزيل يتطلب الاتصال بالإنترنت.",
+  "offlineMapsBusy": "توجد خريطة قيد التنزيل حالياً. يُرجى الانتظار حتى اكتمال التنزيل.",
+  "offlineMapsEmpty": "لا توجد خرائط منشورة حتى الآن.",
+  "offlineMapsForbidden": "لا يملك حسابك صلاحية الوصول إلى الخرائط.",
+  "offlineMapsLoadFailed": "تعذّر جلب قائمة الخرائط.",
+  "offlineMapsErrorInterrupted": "انقطع التنزيل. اضغط على «متابعة» لاستئنافه من الموضع الذي توقف عنده.",
+  "offlineMapsErrorChecksum": "الملف تالف وقد حُذف. أعد تنزيله.",
+  "offlineMapsErrorNoSpace": "لا توجد مساحة تخزين كافية على الهاتف.",
+  "offlineMapsErrorFormat": "لا يستطيع هذا الإصدار من التطبيق قراءة الخريطة المنشورة. يُرجى تحديث التطبيق.",
+  "offlineMapsErrorNoStyle": "لم يُنشر نمط الخريطة على الخادم بعد. حاول مرة أخرى لاحقاً.",
+  "offlineMapsErrorNotPublished": "لم تعد هذه الخريطة منشورة.",
+  "offlineMapsNoMapPrompt": "لم تُنزّل خريطة الشوارع على الهاتف بعد",
+  "totpTitle": "رمز تطبيق المصادقة",
+  "totpBody": "افتح تطبيق المصادقة على هاتفك واكتب الرمز المكوّن من 6 أرقام الظاهر لحساب Eshara.",
+  "totpCodeLabel": "رمز تطبيق المصادقة من 6 أرقام",
+  "totpLostPhone": "فقدت هاتفي؟ استخدم رمز استرداد",
+  "totpUseApp": "استخدم رمز تطبيق المصادقة",
+  "recoveryCodeLabel": "رمز الاسترداد",
+  "recoveryCodeBody": "اكتب أحد رموز الاسترداد التي حفظتها عند ربط التطبيق. كل رمز يعمل مرة واحدة.",
+  "codeErrorWrongTotp": "الرمز غير صحيح أو سبق استخدامه. انتظر الرمز التالي في التطبيق وحاول مجدداً.",
+  "codeErrorWrongRecovery": "رمز الاسترداد غير صحيح أو سبق استخدامه.",
+  "codeAttemptsLeft": "المحاولات المتبقية: {count}",
+  "@codeAttemptsLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "codeErrorTotpLocked": "رموز خاطئة كثيرة. أُوقف الإدخال حتى الساعة {time}.",
+  "@codeErrorTotpLocked": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "codeErrorRecoveryFormat": "اكتب رمز الاسترداد كما حفظته (20 حرفاً على الأكثر).",
+  "codeErrorTotpUnreadable": "تعذّرت قراءة إعداد تطبيق المصادقة لهذا الحساب. اطلب من مدير النظام إعادة ضبط التطبيق.",
+  "totpSetupTitle": "ربط تطبيق المصادقة",
+  "totpSetupRequiredBody": "حسابك يتطلب تطبيق مصادقة. امسح الرمز بتطبيق مثل Google Authenticator أو Microsoft Authenticator، وسيظهر الحساب فيه باسم Eshara.",
+  "totpSetupBody": "امسح الرمز بتطبيق مصادقة مثل Google Authenticator أو Microsoft Authenticator، وسيظهر الحساب فيه باسم Eshara.",
+  "totpQrLabel": "رمز QR لربط تطبيق المصادقة",
+  "totpOpenApp": "افتح في تطبيق المصادقة",
+  "totpOpenAppHint": "لا يمكن مسح الرمز بالهاتف نفسه، فافتح التطبيق مباشرة من هنا.",
+  "totpNoApp": "لم نجد تطبيق مصادقة على هذا الهاتف. ثبّت واحداً أو اكتب المفتاح يدوياً.",
+  "totpManualKey": "أو اكتب هذا المفتاح يدوياً في التطبيق",
+  "copyAction": "نسخ",
+  "copiedMessage": "تم النسخ",
+  "totpSetupExpiresIn": "تنتهي مهلة الربط بعد {time}",
+  "@totpSetupExpiresIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "totpSetupExpired": "انتهت مهلة ربط التطبيق (10 دقائق). ابدأ من جديد.",
+  "totpRestart": "ابدأ من جديد",
+  "totpSetupCodeLabel": "اكتب أول رمز يظهر في التطبيق",
+  "totpConfirm": "تأكيد الربط",
+  "recoveryCodesTitle": "رموز الاسترداد",
+  "recoveryCodesWarning": "تظهر هذه الرموز مرة واحدة فقط. احفظها في مكان آمن: إذا فقدت هاتفك تدخل بأحدها، وكل رمز يعمل مرة واحدة.",
+  "recoveryCodesCopy": "نسخ الرموز",
+  "recoveryCodesSave": "حفظ كملف نصي",
+  "recoveryCodesSaved": "حفظتها في مكان آمن",
+  "recoveryCodesContinue": "متابعة",
+  "recoveryCodesFileTitle": "رموز الاسترداد لحساب Eshara. كل رمز يعمل مرة واحدة.",
+  "recoveryUsedTitle": "دخلت برمز استرداد",
+  "recoveryUsedBody": "إذا كان لديك هاتف جديد فاربطه بتطبيق المصادقة من إعدادات الأمان. وإذا نفدت رموزك، يعيد السوبر أدمن ضبط التطبيق لك.",
+  "recoveryUsedLink": "ربط الهاتف الآن",
+  "later": "لاحقاً",
+  "mfaTitle": "تطبيق المصادقة",
+  "mfaOn": "مفعّل",
+  "mfaOff": "غير مفعّل",
+  "mfaEnabledSince": "مفعّل منذ {date}",
+  "@mfaEnabledSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "mfaOffBody": "عند التفعيل يطلب الدخول رمزاً من تطبيق المصادقة على هاتفك.",
+  "mfaRequiredNote": "دورك يتطلب تطبيق المصادقة، فلا يمكن إيقافه.",
+  "mfaCodesLeft": "رموز الاسترداد المتبقية: {count}",
+  "@mfaCodesLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mfaCodesLow": "بقي لديك عدد قليل من رموز الاسترداد. أنشئ رموزاً جديدة.",
+  "mfaSetupPending": "يوجد ربط بدأ ولم يُؤكَّد بعد.",
+  "mfaEnable": "تفعيل تطبيق المصادقة",
+  "mfaChangePhone": "ربط هاتف جديد",
+  "mfaNewCodes": "رموز استرداد جديدة",
+  "mfaDisable": "إيقاف تطبيق المصادقة",
+  "mfaLoadError": "تعذّر تحميل حالة تطبيق المصادقة.",
+  "mfaEnableBody": "اكتب كلمة المرور للمتابعة.",
+  "mfaChangePhoneBody": "يبقى التطبيق الحالي يعمل حتى تؤكد الهاتف الجديد.",
+  "mfaNewCodesBody": "الرموز القديمة تتوقف عن العمل فوراً.",
+  "mfaDisableBody": "سيعود الدخول إلى كلمة المرور وحدها.",
+  "mfaContinue": "متابعة",
+  "mfaEnabledDone": "فُعّل تطبيق المصادقة.",
+  "mfaDisabledDone": "أُوقف تطبيق المصادقة.",
+  "mfaCodesDone": "أُنشئت رموز استرداد جديدة.",
+  "mfaPasswordLocked": "محاولات خاطئة كثيرة لكلمة المرور. حاول مجدداً بعد الساعة {time}.",
+  "@mfaPasswordLocked": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "mfaStateChanged": "تغيّرت حالة تطبيق المصادقة، فحدّثنا الصفحة.",
+  "sessionUnknownDevice": "جهاز غير معروف",
+  "sessionAppVersion": "التطبيق {version}",
+  "@sessionAppVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "inboxMarkAllRead": "تعليم الكل كمقروء",
+  "inboxAll": "الكل",
+  "inboxUnread": "غير المقروءة ({count})",
+  "inboxEmpty": "لا توجد إشعارات بعد",
+  "inboxNoUnread": "لا توجد إشعارات غير مقروءة",
+  "@inboxUnread": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deviceBatteryLabel": "بطارية الجهاز",
+  "gsmLabel": "إشارة GSM",
+  "supplyVoltageLabel": "جهد المركبة",
+  "percentValue": "{value}٪",
+  "voltValue": "{value} فولت",
+  "@percentValue": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "@voltValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
+}

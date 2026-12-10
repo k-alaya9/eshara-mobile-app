@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Debug-only overlay of the release network security config (src/main/res/xml).
+  It permits plain HTTP to the development gateway and to nothing else. Release builds do not include this file.
+  Keep this host in sync with API_CLEARTEXT_HOSTS in env/dev.json. Remove both when the gateway is HTTPS.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">173.208.151.104</domain>
+    </domain-config>
+</network-security-config>

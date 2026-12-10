@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The launcher name; values-ar has the Arabic one. -->
+    <string name="app_name">Eshara</string>
+    <string name="notification_channel_id" translatable="false">eshara_alerts</string>
+    <string name="notification_channel_name">Alerts and warnings</string>
+</resources>

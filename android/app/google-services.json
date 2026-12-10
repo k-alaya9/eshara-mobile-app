@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "56000055861",
+    "project_id": "eshara-d984d",
+    "storage_bucket": "eshara-d984d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56000055861:android:3cedfa6293ce09c027ff7c",
+        "android_client_info": {
+          "package_name": "com.pro.eshara"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPfUKHDLdHSCyp7jOzyua3qmI2-UY8cYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

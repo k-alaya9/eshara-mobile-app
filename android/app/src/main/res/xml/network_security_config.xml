@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Release-safe default: HTTPS only, trusted through the system certificate store.
+  Certificate validation is never relaxed here.
+  Debug builds add one development host in src/debug/res/xml. Remove that when the gateway is served over HTTPS.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
